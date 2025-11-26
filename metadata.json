@@ -1,0 +1,7 @@
+{
+  "name": "Copy of HairStyle AI Studio 1",
+  "description": "A professional hairstyle simulation app using Gemini Nano Banana Pro. Upload your photo, choose a style, and see the transformation instantly on a clean white background.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
